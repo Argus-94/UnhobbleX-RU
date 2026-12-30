@@ -1,0 +1,52 @@
+# -*- coding: utf-8 -*-
+T2 = {
+# ---- BenchmarkVideo.cs (user-visible messages only) ----
+"Video was not recorded: ffmpeg was not found (put it in PATH or its path in FFMPEG).": "Видео не записано: ffmpeg не найден (поместите его в PATH или укажите путь в переменной FFMPEG).",
+"The video encoder stopped early (exit code ": "Кодек видео остановился досрочно (код выхода ",
+"Video stopped after 8 segments: the game window kept moving or changing size.": "Запись видео остановилась после 8 сегментов: окно игры продолжало двигаться или менять размер.",
+"Video waits: the game window is not entirely on the main display.": "Видео ждёт: окно игры не полностью находится на главном экране.",
+"Video waits": "Видео ждёт",
+"No GPU video encoder answered: x264 runs on the CPU and lowers the frame rate of every mode.": "Ни один видеоэнкодер на видеокарте не ответил: x264 работает на процессоре и снижает частоту кадров во всех режимах.",
+"Sound was not recorded: ": "Звук не записан: ",
+"Video capture could not start: ffmpeg found no working encoder.": "Не удалось начать запись видео: ffmpeg не нашёл рабочий энкодер.",
+"no sound arrived": "звук не поступил",
+" The sound is saved next to it as ": " Звук сохранён рядом с ним как ",
+"Sound was not added to the video: its start time could not be read.": "Звук не добавлен в видео: не удалось прочитать его время начала.",
+"Sound was not added to the video: ffmpeg took too long.": "Звук не добавлен в видео: ffmpeg работал слишком долго.",
+"Sound was not added to the video (ffmpeg exit code ": "Звук не добавлен в видео (код выхода ffmpeg ",
+# ---- Mafia2Profile.cs ----
+"Read past the end of the file.": "Чтение вышло за конец файла.",
+"Unterminated string.": "Незавершённая строка.",
+"Stepped float ": "Дробное значение с шагом ",
+" is not supported.": " не поддерживается.",
+"Unknown game-params node type ": "Неизвестный тип узла game-params: ",
+"gameparams.bin was not recognised.": "Файл gameparams.bin не распознан.",
+"profile.dat header was not recognised.": "Заголовок profile.dat не распознан.",
+"profile.dat does not match gameparams.bin.": "profile.dat не соответствует gameparams.bin.",
+"Option ": "Параметр «",
+" is missing.": "» отсутствует.",
+" has an unexpected value ": "» имеет неожиданное значение ",
+"value": "значение",
+" takes ": "» принимает значения от ",
+" to ": " до ",
+# ---- MiniGame.cs ----
+"Ready.": "Готово.",
+"Mini-game": "Мини-игра",
+# ---- Cores.cs ----
+"CPU —": "ЦП —",
+"CPU  ": "ЦП  ",
+" cores > 50 %": " ядер > 50 %",
+# ---- Modes.cs Describe backend words (display only) ----
+"hybrid": "гибридный",
+"unknown": "неизвестно",
+"Experimental": "Экспериментально",
+# ---- Shortcuts.cs Names (display only) ----
+"Reserved": "Зарезервировано",
+"Descend": "Вниз",
+"Forward": "Вперёд",
+"Backward": "Назад",
+"Left": "Влево",
+"Right": "Вправо",
+" and ": " и ",
+"Reset": "Сбросить",
+}

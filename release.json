@@ -1,0 +1,20 @@
+{
+  "version": "0.0.2-ru",
+  "file_version": "0.0.2.0",
+  "product_version": "0.0.2-ru+source.01c2e57f3546",
+  "source_sha256": "01c2e57f3546687cfe314896c313479080e71d230e1bdbc50f8ac665c478d3b0",
+  "source": {
+    "kind": "commit",
+    "commit": "7a838373bf45299affefcb4880268bedbca59bd9"
+  },
+  "based_on": "official UnhobbleX 0.0.2",
+  "panel": "Russian UI rebuilt from translated panel sources (net48, AnyCPU)",
+  "loader_and_minigame": "official 0.0.2 binaries, unchanged (require MSVC/Windows to rebuild)",
+  "executable_sha256": "80ccadd59308411c854cc6811beab36f215b4499bae7c44b127132d3fccbd5d9",
+  "embedded_resource_count": 4,
+  "app_file_count": 30,
+  "loader_sha256": "a6233cbd708e2c0d4933d59349cbcdb2dbe70de90e351aca78cbbaf861234e54",
+  "standalone_exe_sha256": "5e3dbff2da1532610e6cb5b68da0ff10d7484999d45c918ee30b4b5d82b31d16",
+  "checks": "panel compiled on Linux with .NET 8 SDK targeting net48; embedded resources and Cyrillic strings verified; not run on Windows or real games",
+  "test_gate": "not in this source tree"
+}

@@ -1,0 +1,10 @@
+Русская сборка UnhobbleX 0.0.2 (Windows x64)
+
+Панель (tools/UnhobbleX/*.cs) переведена на русский и собирается так (нужен .NET SDK с поддержкой net48 / EnableWindowsTargeting):
+  dotnet build build-panel/UnhobbleX.Ru.csproj -c Release -p:EnableWindowsTargeting=true
+В проекте (build-panel/UnhobbleX.Ru.csproj) ресурсы берутся из исходного дерева репозитория:
+assets/branding/unhobblex.ico и assets/audio/deep-glide-*.wav — положите папку assets рядом или правьте пути.
+
+PhysXLoader.dll (32-битный, для 32-битных игр) и StandalonePlayground.exe (x64) в готовый ZIP взяты из официального релиза 0.0.2 без изменений: загрузчик требует MSVC (inline asm/SEH) под Windows, мини-игра собирается через CMake+MSVC.
+
+Перевод: translations_part*.py + apply_translations.py (применяет словарь к литералам, сохраняя плейсхолдеры).

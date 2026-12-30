@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>UnhobbleX</AssemblyName>
+    <RootNamespace>UnhobbleX</RootNamespace>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <Deterministic>true</Deterministic>
+    <LangVersion>7.3</LangVersion>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AutoGenerateBindingRedirects>false</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="/workspace/UnhobbleX-ru/panel-src/*.cs" LinkBase="Panel" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="/workspace/UnhobbleX/assets/branding/unhobblex.ico">
+      <LogicalName>UnhobbleX.Icon</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="/workspace/UnhobbleX/assets/audio/deep-glide-off.wav">
+      <LogicalName>UnhobbleX.Sound.off</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="/workspace/UnhobbleX/assets/audio/deep-glide-exact.wav">
+      <LogicalName>UnhobbleX.Sound.exact</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="/workspace/UnhobbleX/assets/audio/deep-glide-enhanced.wav">
+      <LogicalName>UnhobbleX.Sound.enhanced</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <ApplicationIcon Include="/workspace/UnhobbleX/assets/branding/unhobblex.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net48" Version="1.0.3" PrivateAssets="All" />
+    <Reference Include="System.Web.Extensions" />
+  </ItemGroup>
+</Project>
